@@ -1,0 +1,302 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial;
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+:root {
+  /*=================ACCENT COLOR==========*/
+  --primary-acent: #e8a020;
+  --primary-purple: #4a3fa0;
+  --primary-badege: #1e1a2e;
+  --primary-badegetext: #a89ef0;
+
+  /*=================BACKGROUND COLOR =========*/
+  --primary-bg: #0d0d0f;
+  --primary-navcard: #111114;
+  --primary-searchbar: #1e1e24;
+  --primary-keyelement: #252540;
+  --primary-bottombar: #0a0a0d;
+
+  /*==================TextColor ==============*/
+  --primary-text: #ffff;
+  --primary-secondarytext: #aaaaaa;
+  --primary-mutedtext: #888888;
+  --primary: dimtext: #555555;
+  /*==================Border=================*/
+  --primary-navborder: #2a2a35;
+  --primary-cardborder: #1e1e28;
+  --primary-inputborder: #333333;
+}
+
+body {
+    background-color:#ECECEC;
+    overflow-x: hidden;
+}
+
+.navbar {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a1a;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+
+}
+
+.nav-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-left a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px;
+}
+
+.icon {
+    width: 80px;
+    border-radius: 50px;
+
+}
+
+.dropdown {
+  position: relative;
+}
+
+
+.dropdown-btn {
+  background-color: #1a1a1a;  
+  color: white;
+  padding: 16px;
+  text-transform: uppercase;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+#active {
+    color: orange;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #1a1a1a;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+
+.dropdown-content a {
+  color: #fff;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+
+.dropdown-content a:hover {
+  background-color: #272727;
+
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.nav-right svg {
+    color: #fff; 
+}
+
+.signin-t{
+    color: #fff;
+    text-transform: uppercase;
+    padding: 10px;
+    font-size: medium;
+    font-family: Arial;
+}
+
+.nav-right #shop{
+    width: 35px;
+    padding: 5px;
+}
+
+.navbar a:hover {
+    color: orange;
+    transform: 0.3s ease out;
+}
+.text-shop {
+    color: #fff;
+    text-transform: uppercase;
+    padding-right: 30px;
+    font-size: medium;
+}
+
+.banner-msi {
+    background-color: lightgray;
+
+}
+
+.banner-msi img {
+    width: 100%;
+    height: auto;
+    max-height: 80vh;
+    object-fit: cover;
+}
+
+/* ==========Full width banner images ============*/
+.container-fluid {
+    max-width: 100%;
+    width: 100%;
+    padding: 0;
+}
+
+.container-fluid .row {
+    margin: 0;
+    width: 100%;
+}
+
+.container-fluid .row .col-12,
+.container-fluid .row .col-lg-12,
+.container-fluid .row .col-md-12,
+.container-fluid .row .col-sm-12 {
+    padding: 0;
+    width: 100%;
+}
+
+.container-fluid .row .col-12 img,
+.container-fluid .row .col-lg-12 img,
+.container-fluid .row .col-md-12 img,
+.container-fluid .row .col-sm-12 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 100%;
+}
+
+.msibannergif {
+    width: 100%;
+    height: auto;
+    max-height: 100vh;
+    object-fit: cover;
+}
+
+.container-filter{
+    background-color: #c5bfbf;
+    overflow-x: hidden;
+}
+
+.laptop-filter {
+    width: 50px;
+}
+
+.handhelds-filter {
+    width: 50px;
+}
+
+.graphic-card {
+    width: 50px;
+}
+
+#msi-img {
+    width: 50%;
+    object-fit: cover;
+    
+}
+
+.product-price {
+    color: red;
+    font-weight: bold;
+}
+
+.information-product {
+    color: red;
+}
+
+.product-detail {
+    font-family: Arial;
+    font-size: 14px;
+    color: rgb(85, 82, 82);
+}
+
+.card {
+    margin: 10px;
+}
+
+.msi-logo-content {
+    width: 30%;
+}
+
+.image-msi-deisgn {
+    width: 40%;
+}
+
+.filter-click , a{
+    text-decoration: none;
+    color:#272727;
+}
+
+#active {
+    color: orange;
+}
+
+#msi-design {
+    width: 60%;
+    object-fit: cover;
+}
+
+.product-name {
+    font-family: Arial;
+    font-weight: bold;
+    color: purple;
+}
+
+.msi-design-title {
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: x-large;
+    color: purple;
+    background-color: rgb(226, 226, 226);
+    padding: 20px;
+}
+
+.msi-design-logo {
+    width: 10%;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    
+}
+
+.footer-img {
+    width: 40%;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.footer-icon-des {
+    text-transform: uppercase;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.footer{
+    color: #fff;
+    background-color:#272727;
+}
+

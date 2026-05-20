@@ -1,0 +1,441 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial;
+}
+
+
+
+.navbar {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a1a;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+
+}
+
+.nav-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-left a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px;
+}
+
+.icon {
+    width: 80px;
+    border-radius: 50px;
+
+}
+
+.dropdown {
+  position: relative;
+}
+
+
+.dropdown-btn {
+  background-color: #1a1a1a;  
+  color: white;
+  padding: 16px;
+  text-transform: uppercase;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+#active {
+    color: orange;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #1a1a1a;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+
+.dropdown-content a {
+  color: #fff;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+
+.dropdown-content a:hover {
+  background-color: #272727;
+
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.nav-right svg {
+    color: #fff; 
+}
+
+.signin-t{
+    color: #fff;
+    text-transform: uppercase;
+    padding: 10px;
+    font-size: medium;
+    font-family: Arial;
+}
+
+.nav-right #shop{
+    width: 35px;
+    padding: 5px;
+}
+
+.navbar a:hover {
+    color: orange;
+    transform: 0.3s ease out;
+}
+.text-shop {
+    color: #fff;
+    text-transform: uppercase;
+    padding-right: 30px;
+    font-size: medium;
+}
+
+.banner-msi {
+    background-color: lightgray;
+
+}
+
+.banner-msi img {
+    width: 100%;
+    height: 80vh;
+}
+
+.container-filter{
+    background-color: #ECECEC;
+}
+
+.laptop-filter {
+    width: 50px;
+}
+
+.handhelds-filter {
+    width: 50px;
+}
+
+.graphic-card {
+    width: 50px;
+}
+
+#msi-img {
+    width: 50%;
+    object-fit: cover;
+    
+}
+
+.product-price {
+    color: red;
+    font-weight: bold;
+}
+
+.information-product {
+    color: red;
+}
+
+.product-detail {
+    font-family: Arial;
+    font-size: 14px;
+    color: rgb(85, 82, 82);
+}
+
+.bannergif-msi {
+    border-radius: 20px;
+}
+
+.msi-logo-content {
+    width: 30%;
+}
+
+.image-msi-deisgn {
+    width: 40%;
+}
+
+.filter-click , a{
+    text-decoration: none;
+    color:#272727;
+}
+
+#active {
+    color: orange;
+}
+
+#msi-design {
+    width: 60%;
+    object-fit: cover;
+}
+
+.msiclaw1 {
+    width: 100%;
+    object-fit: cover;
+    margin: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.title {
+    font-family: Arial;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+li {
+    font-family: Arial;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.detail-list {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn {
+    background-color:crimson;
+    color: #fff;
+    width: 120px;
+    margin: 0 auto;
+}
+
+button:hover {
+    background-color:firebrick;
+    transform: 0.3s ease-out;
+}
+
+
+.claw7 {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+
+}
+
+.product-price {
+    font-family: Arial;
+    font-size: 18px;
+    color: red;
+}
+
+.claw8 {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.media {
+    width: 100%;
+}
+
+.entertainment {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+.img-media, img {
+    width: 100%;
+}
+
+.entertainment-banner {
+    background-color:aqua;
+    width: 100%;
+}
+
+.handheld-banner {
+    width: 100%;
+    object-fit: cover;
+}
+
+.advertising{
+    background-color:#000000;
+    width: 100%;
+    /* padding: 50px; */
+}
+
+
+.ad-banner img {
+    width: 100%;
+    object-fit: cover;
+    
+}
+
+.ad-banner {
+    position: relative;
+    overflow: hidden;;
+}
+
+.overlay-text {
+    position: absolute;
+    font-family: Arial;
+    top: 30%;
+    left: 5%;
+    transform: translateY(-30%);
+    color:aliceblue;
+}
+
+.btn {
+    width: 150px;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.btn-text {
+    color:aliceblue;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color:burlywood;
+    transform: 0.3 ease out;
+}
+
+
+.ad-img2 {
+    width: 100%;
+    height: 20%;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+
+.add-banner2 {
+    position: relative;
+    overflow: hidden;
+}
+
+
+.overlay-text2 {
+    position: absolute;
+    top: 30%;
+    left: 5%;
+    transform: translateY(-30%);
+}
+
+.overlay-title2 {
+    font-family: Arial;
+    font-size: 28px;
+    font-weight: bold;
+    color:aliceblue;
+}
+
+.overlay-detail2 {
+    font-family: Arial;
+    color:aliceblue;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.overlay-percent{
+    font-family: Arial;
+    font-size: 48px;
+    font-weight: bold;
+    color: #0578fa;
+    margin: 0px;
+
+}
+
+.performance-wrapper{
+    display: flex;
+    position: absolute;
+    gap: 50px;
+    top: 55%;
+    left: 5%;
+}
+
+.overlay-percent2 {
+    color:rgb(255, 59, 111);
+    font-family: Arial;
+    font-size: 48px;
+    font-weight: bold;
+}
+.cpu-performance {
+    font-size: 18px;
+    color:aliceblue;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.gpu-performance {
+    font-size: 18px;
+    color:aliceblue;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.performance {
+    font-size: 18px;
+    color:aliceblue;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.eventialy{
+    display: flex;
+    flex-direction: column;
+}
+
+.overlay-percent3 {
+    font-size: 48px;
+    font-weight: bold;
+    color:#0578fa;
+}
+
+.better-performance {
+    color: #fff;
+    font-size: 18px;
+}
+
+
+.footer-img {
+    width: 40%;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.footer-icon-des {
+    text-transform: uppercase;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.footer{
+    color: #fff;
+    background-color:#272727;
+}
+
+
+

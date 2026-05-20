@@ -1,0 +1,1169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../boostrap.css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/asus.css" />
+    <title>ASUS Laptop</title>
+  </head>
+  <body>
+    <!-- ---------Navbar-------------- -->
+    <div class="navbar">
+      <div class="nav-left">
+        <img
+          class="icon"
+          src="./img/9766a7f3-178c-4573-85aa-8b7b93e6013b.png"
+          alt=""
+        />
+        <a href="../index.html">Home</a>
+        <!-- <a href="#">Product</a> -->
+        <div class="dropdown">
+          <button id="active" class="dropdown-btn">ASUS</button>
+          <div class="dropdown-content">
+            <a href="../page/product.html">MSI</a>
+            <a href="#">Pc Build</a>
+            <a href="#">Acesscories</a>
+          </div>
+        </div>
+        <a href="#">Service</a>
+        <a href="#">Location</a>
+      </div>
+
+      <div class="nav-right">
+        <svg
+          id="shop"
+          xmlns="http://www.w3.org/2000/svg"
+          width="80"
+          height="80"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="currentColor"
+            d="M2.316 3.25a.75.75 0 1 0 0 1.5h1.181a.75.75 0 0 1 .743.646l1.254 8.917a2.25 2.25 0 0 0 2.228 1.937h10.344a.75.75 0 0 0 0-1.5H7.722a.75.75 0 0 1-.743-.646l-.12-.853h10.852a2.25 2.25 0 0 0 2.15-1.583l1.921-6.188a.75.75 0 0 0-.716-.972H5.516A2.25 2.25 0 0 0 3.498 3.25zm3.525 2.758h14.207l-1.62 5.215a.75.75 0 0 1-.717.527H6.648zM7.784 17.75a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 0 0 0-3.5m6.786 1.75a1.75 1.75 0 1 1 3.5 0a1.75 1.75 0 0 1-3.5 0"
+          />
+        </svg>
+        
+        <a class="cart" href="../page/cart.html">
+          <h4 class="text-shop">Cart <span id="cartBadge" style="display: none;">0</span></h4>
+        </a>
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="35"
+          height="50"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="currentColor"
+            d="M12 19.2c-2.5 0-4.71-1.28-6-3.2c.03-2 4-3.1 6-3.1s5.97 1.1 6 3.1a7.23 7.23 0 0 1-6 3.2M12 5a3 3 0 0 1 3 3a3 3 0 0 1-3 3a3 3 0 0 1-3-3a3 3 0 0 1 3-3m0-3A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10c0-5.53-4.5-10-10-10"
+          />
+        </svg>
+        <h5 class="signin-t">Sign In</h5>
+      </div>
+    </div>
+    <!-- -----------------Banner----------------------------- -->
+    <div class="container-fluid p-0">
+      <div class="row slider-banner">
+        <div class="col-lg-12 col-md-12 col-sm-12">
+          <div class="slider-img">
+            <img class="slide active" src="../img/SlideAusimg1.jpeg" alt="" />
+            <img class="slide" src="../img/SlideAsusimg2.png" alt="" />
+            <img class="slide" src="../img/SlideAsusimg3.jpg" alt="" />
+            <!-- 
+            <button class="slide-btn" onclick="prevSlide()">❮</button>
+            <button class="slide-btn" onclick="nextSlide()">❯</button> -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- --------------------Filter------------------------- -->
+    <div class="container-filter my-0">
+      <center>
+        <div class="row">
+          <div
+            class="col col d-flex align-item-center justify-content-center p-4"
+          >
+            <div class="col-3">
+              <div class="product-filte my-3">
+                <img class="laptop-filter" src="../img/114734.png" alt="" />
+              </div>
+              <a class="filter-click" href="#" id="active"
+                ><span class="filter-text">Laptop</span></a
+              >
+            </div>
+
+            <div class="col-3">
+              <div class="product-filte my-3">
+                <img
+                  class="handhelds-filter d-flex flex-colums"
+                  src="../img/download.svg"
+                  alt=""
+                />
+              </div>
+              <a class="filter-click" href="../page/handheld.html"
+                ><span class="filter-text">HandHelds</span></a
+              >
+            </div>
+
+            <div class="col-3">
+              <div class="product-filte my-3">
+                <img
+                  class="laptop-filter d-flex flex-colums"
+                  src="../img/moniter (1).svg"
+                  alt=""
+                />
+              </div>
+              <a class="filter-click" href="../page/msimonitor.html"
+                ><span class="filter-text">Monitor</span></a
+              >
+            </div>
+
+            <div class="col-3">
+              <div class="product-filter my-3">
+                <img class="graphic-card" src="../img/graphiccard.png" alt="" />
+              </div>
+              <a class="filter-click" href="../page/graphiccard.html"
+                ><span class="filter-text">Graphic Card</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </center>
+    </div>
+
+    <!-- ----------Toast Notification---------- -->
+    <div id="toast" class="toast"></div>
+
+    <!-- --------------------Content---------------------------->
+    <div id="productGrid" class="container my-5">
+      <div class="row">
+        <!-- card1 -->
+        <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div align="center" class="img">
+              <img class="img-top" src="../img/RogStrictG16.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h5 align="center" class="product-title">ASUS ROG G615JHR-RV073</h5>
+              <p align="center" class="product-price">2380$</p>
+              <div class="product-info">
+                <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                
+                <button class="btn">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- card2 -->
+
+              <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div align="center" class="img">
+              <img class="img-top" src="../img/RogStrictG16.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h5 align="center" class="product-title">ASUS ROG G615JHR-RV073</h5>
+              <p align="center" class="product-price">2380$</p>
+              <div class="product-info">
+                <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+          <!-- card3 -->
+           
+              <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div align="center" class="img">
+              <img class="img-top" src="../img/RogStrictG16.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h5 align="center" class="product-title">ASUS ROG G615JHR-RV073</h5>
+              <p align="center" class="product-price">2380$</p>
+              <div class="product-info">
+                <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                
+                <button class="btn">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+           
+           
+      </div>
+
+      <!-- card 4 row 2 -->
+       <div class="row">
+        <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div align="center" class="img-row2">
+              <img class="img-top2" src="../img/RogScar18jpg.jpg" alt="">
+            </div>
+
+            <div class="card-body">
+              <p align="center" class="product-title">ASUS ROG G815LP-S9081W</p>
+              <p align="center" class="product-price">$2460</p>
+
+              <div class="product-info">
+                 <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">
+                  Add to Cart
+                </button>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+  
+        <!-- card5 -->
+             <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div align="center" class="img-row2">
+              <img class="img-top2" src="../img/RogScar18jpg.jpg" alt="">
+            </div>
+
+            <div class="card-body">
+              <p align="center" class="product-title">ASUS ROG G815LP-S9081W</p>
+              <p align="center" class="product-price">$2460</p>
+
+              <div class="product-info">
+                 <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">
+                  Add to Cart
+                </button>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- card6 -->
+             <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div align="center" class="img-row2">
+              <img class="img-top2" src="../img/RogScar18jpg.jpg" alt="">
+            </div>
+
+            <div class="card-body">
+              <p align="center" class="product-title">ASUS ROG G815LP-S9081W</p>
+              <p align="center" class="product-price">$2460</p>
+
+              <div class="product-info">
+                 <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">
+                  Add to Cart
+                </button>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+          </div>
+
+          <!-- -----------AsusTuf---------------- -->
+
+          <center>
+
+                <div class="container my-5">
+            <div class="row tuf-banner">
+              <div class="col-lg-12 col-md-12 col-sm-12">
+ 
+                <div class="content">
+                 <h2  class="tuf-title">Tuf Gaming
+                 </h2>
+
+                 <!-- <div class="img-tuf">
+                     <img class="tuf-logo" src="../img/TufGamingLogo.png" alt="">
+                 </div> -->
+                </div>
+
+          
+              </div>
+            </div>
+           </div>
+
+           <div class="container my-5">
+            <div class="row">
+              <div class="col-lg-12 col-md-12 col-sm-12">
+                <video autoplay loop muted>
+                   <source src="../videos/ASUS-TUF-Gaming-F16-Intel-2024.mp4" type="video/mp4">
+                      </video>
+              </div>
+            </div>
+           </div>
+        </div>
+
+       </div>
+    </div>
+
+          </center>
+
+          <!-- ----------Content------------- -->
+         <div class="container my-5">
+          <div class="row">
+            <div class="col-lg-4 col-md-4 col-sm-4">
+              <div class="card">
+                <div class="img-tuf">
+                  <img class="img-top tuf-img" src="../img/AsusTuf-1jpg.jpg" alt="">
+                </div>
+
+                <div class="card-body">
+                  <p class="product-title">ASUS TUF A15 FA506NCG-HN205W</p>
+                  <p align="center" class="product-price">$799.00</p>
+
+                  <div class="product-info">
+                     <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">
+                  Add to Cart
+                </button>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card2 -->
+
+             <div class="col-lg-4 col-md-4 col-sm-4">
+              <div class="card">
+                <div class="img-tuf">
+                  <img class="img-top tuf-img" src="../img/Asus-Tuf-2.jpg" alt="">
+                </div>
+
+                <div class="card-body">
+                  <p class="product-title">ASUS TUF A15 FA506NCG-HN205W</p>
+                  <p align="center" class="product-price">$799.00</p>
+
+                  <div class="product-info">
+                     <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">
+                  Add to Cart
+                </button>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card4 -->
+              <div class="col-lg-4 col-md-4 col-sm-4">
+              <div class="card">
+                <div class="img-tuf">
+                  <img class="img-top tuf-img" src="../img/Asus-Gaming.jpg" alt="">
+                </div>
+
+                <div class="card-body">
+                  <p class="product-title">ASUS TUF A15 FA506NCG-HN205W</p>
+                  <p align="center" class="product-price">$799.00</p>
+
+                  <div class="product-info">
+                     <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">
+                  Add to Cart
+                </button>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+
+          <!-- -row2 -->
+
+          <!-- card4 -->
+           <div class="row">
+
+             <div class="col-lg-4 col-md-4 col-sm-4">
+              <div class="card">
+                <div class="img-tuf">
+                  <img class="img-top tuf-img" src="../img/AsusTuf-1jpg.jpg" alt="">
+                </div>
+
+                <div class="card-body">
+                  <p class="product-title">ASUS TUF A15 FA506NCG-HN205W</p>
+                  <p align="center" class="product-price">$799.00</p>
+
+                  <div class="product-info">
+                     <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">
+                  Add to Cart
+                </button>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ----------card5 -->
+
+             <div class="col-lg-4 col-md-4 col-sm-4">
+              <div class="card">
+                <div class="img-tuf">
+                  <img class="img-top tuf-img" src="../img/AsusTuf-1jpg.jpg" alt="">
+                </div>
+
+                <div class="card-body">
+                  <p class="product-title">ASUS TUF A15 FA506NCG-HN205W</p>
+                  <p align="center" class="product-price">$799.00</p>
+
+                  <div class="product-info">
+                     <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">
+                  Add to Cart
+                </button>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- --card6 -->
+
+             <div class="col-lg-4 col-md-4 col-sm-4">
+              <div class="card">
+                <div class="img-tuf">
+                  <img class="img-top tuf-img" src="../img/AsusTuf-1jpg.jpg" alt="">
+                </div>
+
+                <div class="card-body">
+                  <p class="product-title">ASUS TUF A15 FA506NCG-HN205W</p>
+                  <p align="center" class="product-price">$799.00</p>
+
+                  <div class="product-info">
+                     <p class="product-detail">
+                  - CPU:
+                  <span class="information-product"
+                    >Intel® Core™ i7-14650HX</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -RAM: <span class="information-product">16GB DDR5</span>
+                </p>
+                <p class="product-detail">
+                  -Storage:
+                  <span class="information-product">1TB M.2 PCie</span>
+                </p>
+                <p class="product-detail">
+                  -Screen:
+                  <span class="information-product"
+                    >16"" FHD (1920 * 1080), 165hz</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -VGA:
+                  <span class="information-product"
+                    >NVIDIA &REG; RTX 5060 8GB GDDR7</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Keyboard:
+                  <span class="information-product-unhilight">Blue Light</span>
+                </p>
+                <p class="product-detail">
+                  -OS:
+                  <span class="information-product-unhilight"
+                    >Window 11 Home License 64 Bit</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Battery:
+                  <span class="information-product-unhilight"
+                    >4-Cell 53.5 Whr</span
+                  >
+                </p>
+                <p class="product-detail">
+                  -Weight:
+                  <span class="information-product-unhilight"
+                    >1.98kg | Color: Translucent Black</span
+                  >
+                </p>
+
+                <button class="btn">
+                  Add to Cart
+                </button>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+           </div>
+         </div>
+
+         <!-- ----------------------Video Advertissing -------------------- -->
+          <div class="container-fluid p-0">
+            
+          </div>
+
+         <!---------------------------- Footer------------------------------------ --->
+    <div id="footer" class="container-fluid p-0 g-0">
+        <center>
+             <footer class="footer py-5">
+            <div class="row">
+                <div class="col-4 col-md-2 mb-3 g-10">
+                    <img class="footer-img ml-5" src="../img/9766a7f3-178c-4573-85aa-8b7b93e6013b.png" alt="">
+                    <h5 class="footer-icon-des ml-5">IPlayGame-Computer</h5>
+                    <h6>Tel: 086247757</h6>
+                    <h6>Email: iplayGameStore@gmail.com</h6>
+             
+                </div>
+
+                <div id="footer-info" class="col-4 col-md-2 mb-3 g-10">
+                    <h5>Product</h5>
+
+                    <ul class="nav flex-column">
+                        <li class="footer-list nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">MSI</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Asus</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Pc Build</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">HandHelds</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Accessories</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-4 col-md-2 mb-3 g-10">
+                    <h5>Service</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Cleaning</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Treatment</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Window Checkup</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Virus Protection</a>
+                        </li>
+                    </ul>
+                </div>   
+                
+                
+                <div class="col-4 col-md-2 mb-3 g-10">
+                    <h5>Address</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">ToulKork</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Aeon-SenSok</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Chip-Mong-271MegaMall</a>
+                        </li>
+                    </ul>
+                </div> 
+                
+                <div class="col-4 col-md-2 mb-3">
+                    <h5>Follow Us</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Facebook</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Instagram</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">TikTok</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <hr>
+                 <p class="copyright">
+                    Copyright&copy; All Rights Reserved I-PlaygameCostumize
+                 </p>
+    
+            </div>
+  
+        </footer>
+    </div>
+
+
+
+
+
+       
+    <script>
+      let slides = document.querySelectorAll(".slide");
+      let index = 0;
+
+      function showSlide(i) {
+        slides.forEach((slide) => slide.classList.remove("active"));
+        slides[i].classList.add("active");
+      }
+
+      function nextSlide() {
+        index++;
+        if (index >= slides.length) index = 0;
+        showSlide(index);
+      }
+
+      function prevSlide() {
+        index--;
+        if (index < 0) index = slides.length - 1;
+        showSlide(index);
+      }
+
+      // Auto slide every 3 seconds
+      setInterval(nextSlide, 3000);
+    </script>
+
+
+
+  
+  </body>
+</html>

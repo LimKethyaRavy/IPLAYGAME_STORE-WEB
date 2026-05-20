@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../boostrap.css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/msimonitor.css" />
+    <title>MSI-Monitor</title>
+  </head>
+  <body>
+    <!----------------------------Navabr---------------------------------------->
+    <div class="navbar">
+      <div class="nav-left">
+        <img
+          class="icon"
+          src="./img/9766a7f3-178c-4573-85aa-8b7b93e6013b.png"
+          alt=""
+        />
+        <a href="../index.html">Home</a>
+        <!-- <a href="#">Product</a> -->
+        <div class="dropdown">
+          <button id="active" class="dropdown-btn">MSI</button>
+          <div class="dropdown-content">
+            <a href="#">Asus</a>
+            <a href="#">Pc Build</a>
+            <a href="#">Acesscories</a>
+          </div>
+        </div>
+        <a href="#">Service</a>
+        <a href="#">Location</a>
+      </div>
+
+      <div class="nav-right">
+        <svg
+          id="shop"
+          xmlns="http://www.w3.org/2000/svg"
+          width="80"
+          height="80"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="currentColor"
+            d="M2.316 3.25a.75.75 0 1 0 0 1.5h1.181a.75.75 0 0 1 .743.646l1.254 8.917a2.25 2.25 0 0 0 2.228 1.937h10.344a.75.75 0 0 0 0-1.5H7.722a.75.75 0 0 1-.743-.646l-.12-.853h10.852a2.25 2.25 0 0 0 2.15-1.583l1.921-6.188a.75.75 0 0 0-.716-.972H5.516A2.25 2.25 0 0 0 3.498 3.25zm3.525 2.758h14.207l-1.62 5.215a.75.75 0 0 1-.717.527H6.648zM7.784 17.75a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 0 0 0-3.5m6.786 1.75a1.75 1.75 0 1 1 3.5 0a1.75 1.75 0 0 1-3.5 0"
+          />
+        </svg>
+        <h5 class="text-shop">Cart</h5>
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="35"
+          height="50"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="currentColor"
+            d="M12 19.2c-2.5 0-4.71-1.28-6-3.2c.03-2 4-3.1 6-3.1s5.97 1.1 6 3.1a7.23 7.23 0 0 1-6 3.2M12 5a3 3 0 0 1 3 3a3 3 0 0 1-3 3a3 3 0 0 1-3-3a3 3 0 0 1 3-3m0-3A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10c0-5.53-4.5-10-10-10"
+          />
+        </svg>
+        <h5 class="signin-t">Sign In</h5>
+      </div>
+    </div>
+
+    <!----------------------------Banner------------------------------------------>
+    <div class="container-fluid p-0">
+      <div class="row">
+        <div class="col-12 col-sm-4 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
+          <img
+            class="monitor-banner"
+            src="../img/MAG271cqr-newBanner.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+
+    <!--------------------FilterContent--------------------------------------->
+    <div class="container-filter">
+      <center>
+        <div class="row">
+          <div
+            class="col col d-flex align-item-center justify-content-center p-4"
+          >
+            <div class="col-3">
+              <div class="product-filte my-3">
+                <img class="laptop-filter" src="../img/114734.png" alt="" />
+              </div>
+              <a class="filter-click" href="#"
+                ><span class="filter-text">Laptop</span></a
+              >
+            </div>
+
+            <div class="col-3">
+              <div class="product-filte my-3">
+                <img
+                  class="handhelds-filter d-flex flex-colums"
+                  src="../img/download.svg"
+                  alt=""
+                />
+              </div>
+              <a class="filter-click" href="../page/handheld.html"
+                ><span class="filter-text">HandHelds</span></a
+              >
+            </div>
+
+            <div class="col-3">
+              <div class="product-filte my-3">
+                <img
+                  class="laptop-filter d-flex flex-colums"
+                  src="../img/moniter (1).svg"
+                  alt=""
+                />
+              </div>
+              <a class="filter-click" id="active" href="../page/msimonitor.html"
+                ><span class="filter-text">Monitor</span></a
+              >
+            </div>
+
+            <div class="col-3">
+              <div class="product-filter my-3">
+                <img class="graphic-card" src="../img/graphiccard.png" alt="" />
+              </div>
+              <a class="filter-click" href="../page/graphiccard.html"
+                ><span class="filter-text">Graphic Card</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </center>
+    </div>
+
+    <!------------------------CardContent---------------------------->
+    <center>
+       <div class="container m-5">
+      <div class="row">
+
+        <!-- card1 -->
+
+        <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div class="img">
+              <img class="img-top p-3" src="../img/msi-monitor1.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h4 class="product-title text-center">MSI PRO MB223</h4>
+              <p class="product-details text-center">
+                24-inch Full HD (1920 x 1080) business monitor featuring a 100Hz
+                refresh rate, 1ms (MPRT) response time, and a VA panel with a
+                3000:1 contrast ratio.
+              </p>
+              <p class="product-price text-center">$140</p>
+
+              <a class="link-btn" href="#"
+                ><button class="btn">Add To Cart</button></a
+              >
+            </div>
+          </div>
+        </div>
+        <!-- card2 -->
+        <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div class="img">
+              <img class="img-top p-3" src="../img/msi-monitor2.jpg" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h4 class="product-title text-center">MSI MAG</h4>
+              <p class="product-details text-center">
+                MSI MAG 325QF E18V ( 31.5"/ WQHD FLAT, Rapid VA / HDR Ready/ 180Hz / 0.5ms ) 
+              </p>
+              <p class="product-price text-center">$220</p>
+
+              <a class="link-btn" href="#"
+                ><button class="btn">Add To Cart</button></a
+              >
+            </div>
+          </div>
+        </div>
+        <!--card3  -->
+        <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div class="img">
+              <img class="img-top" src="../img/msiMag27.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h4 class="product-title text-center">MSI PRO MB223</h4>
+              <p class="product-details text-center">
+                24-inch Full HD (1920 x 1080) business monitor featuring a 100Hz
+                refresh rate, 1ms (MPRT) response time, and a VA panel with a
+                3000:1 contrast ratio.
+              </p>
+              <p class="product-price text-center">$140</p>
+
+              <a class="link-btn" href="#"
+                ><button class="btn">Add To Cart</button></a
+              >
+            </div>
+          </div>
+        </div>
+        <!-- card4 -->
+        <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div class="img">
+              <img class="img-top" src="../img/MsiOlend32.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h4 class="product-title text-center">MPG 322UR QD-OLED X24</h4>
+              <p class="product-details text-center">
+                32-inch 4k resolution Oled gaming monitor best for creative work and game. 
+              </p>
+              <p class="product-price text-center">$140</p>
+
+              <a class="link-btn" href="#"
+                ><button class="btn">Add To Cart</button></a
+              >
+            </div>
+          </div>
+        </div>
+        <!-- card5 -->
+        <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div class="img">
+              <img class="img-top" src="../img/msiOlend34.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h4 class="product-title text-center">MSI PRO MB223</h4>
+              <p class="product-details text-center">
+                24-inch Full HD (1920 x 1080) business monitor featuring a 100Hz
+                refresh rate, 1ms (MPRT) response time, and a VA panel with a
+                3000:1 contrast ratio.
+              </p>
+              <p class="product-price text-center">$140</p>
+
+              <a class="link-btn" href="#"
+                ><button class="btn">Add To Cart</button></a
+              >
+            </div>
+          </div>
+        </div>
+                <!-- card6 -->
+        <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div class="img">
+              <img class="img-top" src="../img/MsiOled27.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h4 class="product-title text-center">MSI PRO MB223</h4>
+              <p class="product-details text-center">
+                24-inch Full HD (1920 x 1080) business monitor featuring a 100Hz
+                refresh rate, 1ms (MPRT) response time, and a VA panel with a
+                3000:1 contrast ratio.
+              </p>
+              <p class="product-price text-center">$140</p>
+
+              <a class="link-btn" href="#"
+                ><button class="btn">Add To Cart</button></a
+              >
+            </div>
+          </div>
+        </div>
+                <!-- card6 -->
+        <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div class="img">
+              <img class="img-top" src="../img/msi-monitor1.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h4 class="product-title text-center">MSI PRO MB223</h4>
+              <p class="product-details text-center">
+                24-inch Full HD (1920 x 1080) business monitor featuring a 100Hz
+                refresh rate, 1ms (MPRT) response time, and a VA panel with a
+                3000:1 contrast ratio.
+              </p>
+              <p class="product-price text-center">$140</p>
+
+              <a class="link-btn" href="#"
+                ><button class="btn">Add To Cart</button></a
+              >
+            </div>
+          </div>
+        </div>
+                <!-- card7 -->
+             <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div class="img">
+              <img class="img-top" src="../img/msi-monitor1.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h4 class="product-title text-center">MSI PRO MB223</h4>
+              <p class="product-details text-center">
+                24-inch Full HD (1920 x 1080) business monitor featuring a 100Hz
+                refresh rate, 1ms (MPRT) response time, and a VA panel with a
+                3000:1 contrast ratio.
+              </p>
+              <p class="product-price text-center">$140</p>
+
+              <a class="link-btn" href="#"
+                ><button class="btn">Add To Cart</button></a
+              >
+            </div>
+          </div>
+        </div>
+                <!-- card8 -->
+             <div class="col-lg-4 col-md-4 col-sm-4">
+          <div class="card">
+            <div class="img">
+              <img class="img-top" src="../img/msi-monitor1.png" alt="" />
+            </div>
+
+            <div class="card-body">
+              <h4 class="product-title text-center">MSI PRO MB223</h4>
+              <p class="product-details text-center">
+                24-inch Full HD (1920 x 1080) business monitor featuring a 100Hz
+                refresh rate, 1ms (MPRT) response time, and a VA panel with a
+                3000:1 contrast ratio.
+              </p>
+              <p class="product-price text-center">$140</p>
+
+              <a class="link-btn" href="#"
+                ><button class="btn">Add To Cart</button></a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- advertisingBanner -->
+    <div class="container-fluid p-0">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12">
+                <img class="OlendBanner" src="../img/monitorBannerMSI.png" alt="">
+            </div>
+        </div>
+    </div>
+    </center>
+   
+      <div id="footer" class="container-fluid p-0 g-0">
+        <center>
+             <footer class="footer py-5">
+            <div class="row">
+                <div class="col-4 col-md-2 mb-3 g-10">
+                    <img class="footer-img ml-5" src="../img/9766a7f3-178c-4573-85aa-8b7b93e6013b.png" alt="">
+                    <h5 class="footer-icon-des ml-5">IPlayGame-Computer</h5>
+                    <h6>Tel: 086247757</h6>
+                    <h6>Email: iplayGameStore@gmail.com</h6>
+             
+                </div>
+
+                <div id="footer-info" class="col-4 col-md-2 mb-3 g-10">
+                    <h5>Product</h5>
+
+                    <ul class="nav flex-column">
+                        <li class="footer-list nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">MSI</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Asus</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Pc Build</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">HandHelds</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Accessories</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-4 col-md-2 mb-3 g-10">
+                    <h5>Service</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Cleaning</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Treatment</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Window Checkup</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Virus Protection</a>
+                        </li>
+                    </ul>
+                </div>   
+                
+                
+                <div class="col-4 col-md-2 mb-3 g-10">
+                    <h5>Address</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">ToulKork</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Aeon-SenSok</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Chip-Mong-271MegaMall</a>
+                        </li>
+                    </ul>
+                </div> 
+                
+                <div class="col-4 col-md-2 mb-3">
+                    <h5>Follow Us</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Facebook</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">Instagram</a>
+                        </li>
+
+                        <li class="nav-item mb-2">
+                            <a href="#" class="footer-info nav-link p-0 text-secondary">TikTok</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <hr>
+                 <p class="copyright">
+                    Copyright&copy; All Rights Reserved I-PlaygameCostumize
+                 </p>
+    
+            </div>
+  
+        </footer>
+    </div>
+
+    
+
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

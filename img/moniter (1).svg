@@ -1,0 +1,12 @@
+<svg width="80" height="80" viewBox="0 0 100 80" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Monitor screen -->
+  <rect x="10" y="10" width="80" height="45" fill="none" stroke="black" stroke-width="3"></rect>
+
+  <!-- Monitor stand -->
+  <line x1="50" y1="55" x2="50" y2="65" stroke="black" stroke-width="3"></line>
+
+  <!-- Monitor base -->
+  <rect x="35" y="65" width="30" height="5" fill="none" stroke="black" stroke-width="3"></rect>
+
+</svg>
